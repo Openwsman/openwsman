@@ -59,7 +59,7 @@ class WsmanTest < Test::Unit::TestCase
       "sSubKeyName" =>  "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall"
     }
     
-    # Name of method invoked on the class (resp. instrance)
+    # Name of method invoked on the class (resp. instance)
     method = "EnumKey"
     result = client.invoke( options, uri, method )
     assert result

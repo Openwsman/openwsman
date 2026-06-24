@@ -89,7 +89,7 @@ typedef struct {} client_opt_t;
    * return current flags bitmask
    *
    * call-seq:
-   *   optins.flags -> Integer
+   *   options.flags -> Integer
    *
    */
   unsigned long get_flags() {

@@ -152,7 +152,7 @@ namespace WsmanClientNamespace
 			// Set user name
 			void SetUserName(const string &user_name);
 
-			// Set passsword
+			// Set password
 			void SetPassword(const string &password);
 
 			// Set encoding

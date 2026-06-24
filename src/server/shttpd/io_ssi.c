@@ -26,7 +26,7 @@ struct ssi_func {
 struct ssi_inc {
 	int		state;		/* Buffering state		*/
 	int		cond;		/* Conditional state		*/
-	FILE		*fp;		/* Icluded file stream		*/
+	FILE		*fp;		/* Included file stream		*/
 	char		buf[CMDBUFSIZ];	/* SSI command buffer		*/
 	size_t		nbuf;		/* Bytes in a command buffer	*/
 	FILE		*pipe;		/* #exec stream			*/

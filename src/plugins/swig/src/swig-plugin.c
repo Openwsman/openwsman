@@ -154,7 +154,7 @@ fmtstr(const char* fmt, ...)
 /*
  * There is one target interpreter, serving multiple plugins
  * The number of plugins using the interpreter is counted in _PLUGIN_COUNT,
- * when the last user goes aways, the target interpreter is unloaded.
+ * when the last user goes away, the target interpreter is unloaded.
  * 
  * _PLUGIN_INIT_MUTEX protects this references counter from concurrent access.
  * 

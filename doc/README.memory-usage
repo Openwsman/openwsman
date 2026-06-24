@@ -119,7 +119,7 @@ max_threads=1
 max_connections_per_thread=8
 thread_stack_size=262144
 
-the idle memory usage was about 4MB and with 10 clients doing enumearation, it went
+the idle memory usage was about 4MB and with 10 clients doing enumeration, it went
 up to about 19MB.
 
 NOTE:

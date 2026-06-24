@@ -31,7 +31,7 @@ cacert='/etc/dummy.cert'
 #default of 5985 is used.
 port=5985
 
-#Default vaule is 0
+#Default value is 0
 noverifypeer=0
 
 #default value is 0

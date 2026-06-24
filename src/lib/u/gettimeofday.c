@@ -27,7 +27,7 @@ int gettimeofday(struct timeval *tv, struct timezone *tz)
     if(tz == NULL)
         return 0;
 
-    /* set the tiemzone struct */
+    /* set the timezone struct */
     tz->tz_minuteswest = tb.timezone;
     tz->tz_dsttime = tb.dstflag;
 

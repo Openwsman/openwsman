@@ -107,7 +107,7 @@ struct __Soap {
 
 	pthread_mutex_t lockSubs; //lock for Subscription Repository
 	char 			*uri_subsRepository; //URI of repository
-	SubsRepositoryOpSetH subscriptionOpSet; //Function talbe of Subscription Repository
+	SubsRepositoryOpSetH subscriptionOpSet; //Function table of Subscription Repository
 	EventPoolOpSetH eventpoolOpSet; //Function table of event source
 	WsContextH      cntx;
 	void           	*dispatcherData;
@@ -332,7 +332,7 @@ struct __WsSubscribeInfo {
 	WsmanAuth       auth_data;
 	WsEndPointEventPoll eventpoll; // plugin related poll process
 	WsEndPointSubscriptionCancel cancel; //plugin related subscription cancel routine
-	WsXmlDocH templateDoc; //template notificaiton document
+	WsXmlDocH templateDoc; //template notification document
 	WsXmlDocH heartbeatDoc; //Fixed heartbeat document
 };
 

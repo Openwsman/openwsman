@@ -374,7 +374,7 @@ ELSE (NOT HAVE_ALLOCA)
 ENDIF (NOT HAVE_ALLOCA)
 
 #
-# The wsman_config file checks include file existance via "#if",
+# The wsman_config file checks include file existence via "#if",
 # requiring a 0/1 argument
 # However CHECK_INCLUDE_FILE , returns ""/"1" resulting in
 # an empty argument to "#if" in the 'false' case
@@ -422,7 +422,7 @@ CHECK_FUNCTION_EXISTS("getifaddrs" HAVE_GETIFADDRS)
 SET( CRAY_STACKSEG_END 0 )
 
 #
-# The wsman_config file checks functions existance via "#if",
+# The wsman_config file checks functions existence via "#if",
 # requiring a 0/1 argument
 # CHECK_FUNCTION_EXISTS however, returns ""/"1" resulting in
 # an empty argument to "#if" in the 'false' case
@@ -448,7 +448,7 @@ INCLUDE(CheckTypeSize)
 SET( CMAKE_REQUIRED_IUNCLUDE "/usr/include/netinet" )
 
 #
-# The wsman_config file checks type existance via "#if",
+# The wsman_config file checks type existence via "#if",
 # requiring a 0/1 argument
 # CHECK_TYPE_SIZE however, returns ""/"1" resulting in
 # an empty argument to "#if" in the 'false' case

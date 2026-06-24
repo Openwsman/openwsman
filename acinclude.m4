@@ -221,7 +221,7 @@ AC_DEFUN([AC_PROG_SWIG],[
 				SWIG_VERSION_GOOD()	
                          
 			elif test $available_major -lt $required_major ; then  
-				# the avialable major is less than required major -- BAD
+				# the available major is less than required major -- BAD
 				SWIG_VERSION_BAD()
 			else  
 				# the available and require major are equal check the minor and patch versions.

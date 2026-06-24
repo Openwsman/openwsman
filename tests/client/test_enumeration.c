@@ -158,7 +158,7 @@ TestData tests[] = {
      0
      },
      {
-     "Enumeration with Count Estimation/Optimzation and get all elements.",
+     "Enumeration with Count Estimation/Optimization and get all elements.",
      "http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_ComputerSystem",
      NULL,
      200,
@@ -167,7 +167,7 @@ TestData tests[] = {
 
      },
      {
-     "Enumeration with Count Estimation/Optimzation/Epr and get all elements.",
+     "Enumeration with Count Estimation/Optimization/Epr and get all elements.",
      "http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_ComputerSystem",
      NULL,
      200,
@@ -176,7 +176,7 @@ TestData tests[] = {
 
      },
      {
-     "Enumeration with Count Estimation/Optimzation/ObjAndEpr and get all elements.",
+     "Enumeration with Count Estimation/Optimization/ObjAndEpr and get all elements.",
      "http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_ComputerSystem",
      NULL,
      200,

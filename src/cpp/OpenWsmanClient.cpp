@@ -598,7 +598,7 @@ void OpenWsmanClient::SetClientCert(
 // Set server certificate params
 // params: cainfo - string naming a file holding one or more certificates to verify the peer with.
 //         capath - string naming a dierctory holding multiple CA certificates to verify the peer with.
-// Give empty strings if you want curl to search for certificates inthe default path
+// Give empty strings if you want curl to search for certificates in the default path
 void OpenWsmanClient::SetServerCert(
 	const string &cainfo,
 	const string &capath)

@@ -7,7 +7,7 @@ Event Source can also be considered to be consisted of two parts: Subscription M
 
 2. Processing Model of WS-Eventing
 
-In our implementation openwsman acts as Event Source, which is responsible for receiving a subscription from a subscriber and sending a notification to an event sink. As there are different events created by different applications in the real world, it is important to make this process as general as possible. The solution is to put the specific eventing production in the plug-in part and intergrate shared  WS-Eventing protocol process in the framework of openwsman. That is to say, the framework and plug-in act together to accomplish a process of WS-Eventing.
+In our implementation openwsman acts as Event Source, which is responsible for receiving a subscription from a subscriber and sending a notification to an event sink. As there are different events created by different applications in the real world, it is important to make this process as general as possible. The solution is to put the specific eventing production in the plug-in part and integrate shared  WS-Eventing protocol process in the framework of openwsman. That is to say, the framework and plug-in act together to accomplish a process of WS-Eventing.
 
 3. Core Data Structures
 To support WS-Eventing protocol, a few new data structures are added. The following are some of the critical ones.
@@ -87,9 +87,9 @@ struct __Soap {
 	pthread_mutex_t lockSubs; //lock for Subscription Repository
 	list_t	         *subscriptionMemList; //memory Repository of Subscriptions
 	char 	*uri_subsRepository; //URI of repository
-	SubsRepositoryOpSetH subscriptionOpSet; //Functions talbe of Subscription Repository
+	SubsRepositoryOpSetH subscriptionOpSet; //Functions table of Subscription Repository
 	WsContextH      cntx;
-	              //TBD claen up and initilaize it;
+	              //TBD clean up and initialize it;
 
 	unsigned long   lastResponseListScanTicks;
 

@@ -756,7 +756,7 @@ cim_verify_class_keys(CMPIConstClass * class,
 		statusP->fault_code = WSMAN_INVALID_SELECTORS;
 		statusP->fault_detail_code =
 			WSMAN_DETAIL_INSUFFICIENT_SELECTORS;
-		debug("insuffcient selectors");
+		debug("insufficient selectors");
 		goto cleanup;
 	} else if (ccount < hash_count(keys)) {
 		statusP->fault_code = WSMAN_INVALID_SELECTORS;
@@ -830,7 +830,7 @@ cim_verify_keys(CMPIObjectPath * objectpath, hash_t * keys,
 	if (opcount > count) {
 		statusP->fault_code = WSMAN_INVALID_SELECTORS;
 		statusP->fault_detail_code = WSMAN_DETAIL_INSUFFICIENT_SELECTORS;
-		debug("insuffcient selectors");
+		debug("insufficient selectors");
 		goto cleanup;
 	} else if (opcount < hash_count(keys)) {
 		statusP->fault_code = WSMAN_INVALID_SELECTORS;
@@ -2414,7 +2414,7 @@ cleanup:
 			rc.rc, (rc.msg) ? CMGetCharPtr(rc.msg) : NULL);
 	if (rc.rc == CMPI_RC_ERR_FAILED) {
 		status->fault_code = WSA_ACTION_NOT_SUPPORTED;
-	} else if(rc.rc != 11){ // an object already exists. We take this erros as success
+	} else if(rc.rc != 11){ // an object already exists. We take this errors as success
 		cim_to_wsman_status(rc, status);
 	}
 	if (rc.msg)
@@ -2479,7 +2479,7 @@ cleanup:
 			rc.rc, (rc.msg) ? CMGetCharPtr(rc.msg) : NULL);
 	if (rc.rc == CMPI_RC_ERR_FAILED) {
 		status->fault_code = WSA_ACTION_NOT_SUPPORTED;
-	} else if(rc.rc != 11){ // an object already exists. We take this erros as success
+	} else if(rc.rc != 11){ // an object already exists. We take this errors as success
 		cim_to_wsman_status(rc, status);
 	}
 	if (rc.msg)

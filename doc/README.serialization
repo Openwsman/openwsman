@@ -92,7 +92,7 @@ size arrays constructed from these types.
       SER_TYPEINFO_UINT32;
       SER_TYPEINFO_BOOL;
       SER_TYPEINFO_STR;
-  If you use dymanic arrays of basic types you must define the corespondent
+  If you use dynamic arrays of basic types you must define the correspondent
   XmlSerializerInfo before defining TDO including this dynamic array. You will
   refer to these TDOs in SER_DYN_ARRAY define and use the fourth argument for
   these types uint8, uint16, uint32, bool and string as the last argument (see

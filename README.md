@@ -131,7 +131,7 @@ You can also specify the configuration file to be used on the command line using
     Tests
      -f, --from-file=<file name>                     Send request from file
      -R, --print-request                             print request on stdout
-     -Q, --request                                   Only output reqest. Not send it.
+     -Q, --request                                   Only output request. Not send it.
      -S, --step                                      Do not perform multiple operations (do not pull data when enumerating)
 
     CIM
@@ -152,7 +152,7 @@ You can also specify the configuration file to be used on the command line using
      -G, --delivery-mode=<mode>                      Four delivery modes available: push/pushwithack/events/pull
      -Z, --notification-uri=<uri>                    Where notifications are sent
      -r, --subscription-expiry-time=<seconds>        subscription expiry time in seconds
-     -H, --heartbeat=<seconds>                       Send hearbeat in an interval
+     -H, --heartbeat=<seconds>                       Send heartbeat in an interval
      -l, --bookmark                                  Send bookmark
      -i, --subscription-identifier=<uuid:XXX>        Used to specify which subscription
      -L, --notify-reference-properties=<xs:anyURI>   Notify Reference Properties
